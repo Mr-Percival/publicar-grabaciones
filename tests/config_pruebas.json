@@ -1,0 +1,35 @@
+{
+  "carpeta_zoom": "C:\\Users\\<usuario>\\Documents\\Zoom",
+  "carpeta_drive": "<id de la carpeta de Drive del Classroom>",
+  "curso": "<id del curso de Classroom>",
+  "tema": "Grabaciones de clase",
+  "correo_avisos": "<correo que recibe los avisos>",
+  "horario_clases": [
+    {
+      "dias": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "desde": "17:00",
+      "hasta": "21:00",
+      "nota": "lunes a viernes"
+    },
+    {
+      "dias": [
+        5
+      ],
+      "desde": "07:00",
+      "hasta": "19:00",
+      "nota": "sábados"
+    }
+  ],
+  "nube_desde": "2026-12-03",
+  "vista_nube": [
+    "shared_screen_with_speaker_view",
+    "active_speaker"
+  ],
+  "espera_nube_min": 20
+}

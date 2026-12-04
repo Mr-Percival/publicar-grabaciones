@@ -1,0 +1,24 @@
+# Credenciales y datos reales: nunca al repo
+secretos/
+config.json
+token.json
+zoom.json
+client_secret*.json
+cliente_oauth*.json
+*.log
+.ultimo_aviso
+notas_privadas.md
+estado.json
+estado.tmp
+registro.log*
+.cerrojo
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Videos (pruebas y grabaciones)
+*.mp4
+*.mp4.part

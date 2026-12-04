@@ -1,0 +1,36 @@
+{
+  "carpeta_zoom": "C:\\Users\\<usuario>\\Documents\\Zoom",
+  "carpeta_drive": "<id de la carpeta de Drive donde se suben los videos>",
+  "curso": "<id del curso de Classroom>",
+  "tema": "Grabaciones de clase",
+  "correo_avisos": "<correo que recibe los avisos>",
+  "prefijo_asunto": "[Grabaciones]",
+  "horario_clases": [
+    {
+      "dias": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "desde": "17:00",
+      "hasta": "21:00",
+      "nota": "lunes a viernes, 0 = lunes"
+    },
+    {
+      "dias": [
+        5
+      ],
+      "desde": "07:00",
+      "hasta": "19:00",
+      "nota": "sábados"
+    }
+  ],
+  "nube_desde": "<AAAA-MM-DD: lo grabado en la nube antes de esta fecha no se toca>",
+  "vista_nube": [
+    "shared_screen_with_speaker_view",
+    "active_speaker"
+  ],
+  "espera_nube_min": 20
+}

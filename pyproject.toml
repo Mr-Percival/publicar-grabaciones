@@ -1,0 +1,24 @@
+[project]
+name = "publicar-grabaciones"
+version = "1.0.0"
+description = "Publishes Zoom class recordings to Google Classroom, verified and hands-off"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "google-api-python-client>=2.195",
+    "google-auth>=2.50",
+    "google-auth-oauthlib>=1.5",
+    "requests>=2.32",
+    "Send2Trash>=2.2",
+]
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E731"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
